@@ -30,5 +30,5 @@
 ## 🔥 Activity
 
 <div align="center">
-  <img src="https://gh-badges-nine.vercel.app/fallout?user=ukarpenkov" alt="GitHub activity, 3 months" width="495" height="180"/>
+  <img src="https://gh-badges-nine.vercel.app/cubism?user=username" alt="activity this month, cubism" width="495" height="180">
 </div>
