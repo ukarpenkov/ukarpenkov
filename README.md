@@ -10,7 +10,7 @@
 - ⚡ Fullstack Developer (React, TypeScript, Node.js)
 - 📚 Continuously improving my skills in TypeScript, React, frontend and backend architecture to build fast, scalable applications.
 - 📨 Telegram: **[@goyury](https://t.me/goyury)**
-- 📧 Email: **[truloveu@gmail.com>](mailto:truloveu@gmail.com>)**
+- 📧 Email: **[truloveu@gmail.com](mailto:truloveu@gmail.com>)**
 ---
 
 ## ⭐ Codewars
