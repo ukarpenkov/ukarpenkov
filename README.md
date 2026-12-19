@@ -30,5 +30,5 @@
 ## 🔥 Activity
 
 <div align="center">
-  <img src="https://gh-badges-nine.vercel.app/cubism?user=ukarpenkov" alt="activity this month, cubism" width="495" height="180">
+  <img src="https://gh-badges-nine.vercel.app/cubism?user=ukarpenkov&v=2" alt="activity this month, cubism" width="495" height="180">
 </div>
